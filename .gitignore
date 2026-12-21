@@ -1,0 +1,31 @@
+# Local data, annotations, environment and generated results.
+data/
+private/
+runs/
+outputs/
+.venv/
+__pycache__/
+.DS_Store
+*.py[cod]
+*.log
+*.edf
+*.EDF
+*.set
+*.fdt
+*.npy
+*.npz
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.mat
+*.csv
+*.tsv
+*.xls
+*.xlsx
+*.json
+*.zip
+
+# Published algorithm settings.
+!postprocessing/published_operating_points.json
+!ablations/archived_operating_points.json
