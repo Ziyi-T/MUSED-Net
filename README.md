@@ -147,3 +147,9 @@ python baselines/train_all_folds_vepinetv2.py "${common[@]}" --batch-size 32
 ```
 
 These commands use the same patient-level splits. For each baseline, apply the window calibration procedure with the model's tuning prediction directory and the `--window-only` option.
+
+## License
+
+The original contributions to MUSED-Net for which the study authors hold licensing rights are available under the [PolyForm Noncommercial License 1.0.0](LICENSE). Commercial uses outside the license's permitted purposes require separate authorization from the relevant rights holder.
+
+Third-party materials retain their applicable licenses and copyright notices. See the [baseline model notices](baselines/THIRD_PARTY_NOTICES.md).
